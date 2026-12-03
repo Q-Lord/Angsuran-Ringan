@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Angsuran Ringan",
+  "short_name": "Angsuran",
+  "description": "Catatan angsuran pribadi yang bisa digunakan offline.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f5f3",
+  "theme_color": "#123c35",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
