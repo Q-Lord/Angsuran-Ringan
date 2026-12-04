@@ -19,6 +19,7 @@
 <section id="list"><h2>Data pelanggan</h2><input id="search" placeholder="Cari nama / barang" oninput="render()"><div id="items"></div></section>
 <section id="form" hidden><h2>Tambah pelanggan</h2><form id="customerForm"><label>Nama pelanggan<input name="name" required></label><label>No. HP<input name="phone" inputmode="tel"></label><label>Alamat<textarea name="address"></textarea></label><label>Barang<input name="item" required></label><label>Harga total (Rp)<input name="total" type="number" min="0" required></label><label>Uang muka / DP (Rp)<input name="dp" type="number" min="0" value="0"></label><label>Angsuran per pembayaran (Rp)<input name="installment" type="number" min="1" required></label><label>Jumlah angsuran yang sudah dibayar (kali)<input name="paidInstallments" type="number" min="0" step="1" value="0"></label><label>Jatuh tempo berikutnya<input name="due" type="date"></label><button class="primary">Simpan pelanggan</button></form></section>
 <section id="detail" hidden></section>
+<section id="monthly"><h2>Rekap pembayaran bulanan</h2><label>Pilih bulan<input id="monthFilter" type="month"></label><div id="monthlyItems"></div></section>
 </main>
 <footer>Data tersimpan di perangkat ini. Ekspor cadangan secara berkala.</footer>
 <script src="./app.js"></script>
